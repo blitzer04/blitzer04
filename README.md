@@ -12,4 +12,4 @@
 ## 📫 How to Reach Me
 
 * **LinkedIn:** [Ching-Wei (Alex) Lin](https://www.linkedin.com/in/ching-wei-lin1/)
-* **Email:** alexlin0527@gmail.com
+* **Email:** alex.lin.career@gmail.com
