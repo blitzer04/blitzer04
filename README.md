@@ -1,15 +1,16 @@
 # Hi, I'm Alex (Ching-Wei Lin)! 👋
 
 ## About Me
-* 🌍 Based in Seattle, WA
-* 🎓 Senior at University of Washington, majoring in Economics and minor in Data Science
 
-## Experiences
+- 🎓 Incoming Master of Financial Engineering student at UCLA Anderson
+- 🎓 University of Washington graduate with a B.A. in Economics and a minor in Data Science
+- 📊 Interested in quantitative finance, financial data analysis, and blockchain analytics
 
-* Previously
-  * Quantitative Analyst Intern @ Definer Labs
+## Experience
+
+- Quantitative Analyst Intern @ DeFiner Labs
 
 ## 📫 How to Reach Me
 
-* **LinkedIn:** [Ching-Wei (Alex) Lin](https://www.linkedin.com/in/ching-wei-lin1/)
-* **Email:** alex.lin.career@gmail.com
+- **LinkedIn:** [Ching-Wei (Alex) Lin](https://www.linkedin.com/in/ching-wei-lin1/)
+- **Email:** [alex.lin.career@gmail.com](mailto:alex.lin.career@gmail.com)
