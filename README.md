@@ -7,7 +7,7 @@ or dashboard, and document what the data can and can't tell us.
 
 ## About Me
 
-- 🎓 Incoming Master of Financial Engineering student at UCLA Anderson
+- 🎓 Master of Financial Engineering student at UCLA Anderson
 - 🎓 University of Washington graduate with a B.A. in Economics and a minor in Data Science
 - 📊 Interested in quantitative finance, financial data analysis, and blockchain analytics
 
