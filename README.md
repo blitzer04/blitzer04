@@ -40,7 +40,7 @@ Click a category to expand.
 <td align="right" valign="top">Jun&nbsp;2025</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/Comparative_Economic_Development">Marriage, Employment, and Earnings in Mexico and Brazil</a></strong><br>An R analysis of how marital status relates to women’s employment and earnings in four IPUMS census samples; the findings are associations, not causal effects.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/Comparative_Economic_Development">Marriage, Employment, and Earnings in Mexico and Brazil</a></strong> · <a href="https://github.com/blitzer04/Comparative_Economic_Development/blob/main/Final%20Project/Econ-448-Final-Paper.html">Paper</a><br>An R analysis of how marital status relates to women’s employment and earnings in four IPUMS census samples; the findings are associations, not causal effects.</td>
 <td align="right" valign="top">Dec&nbsp;2025</td>
 </tr>
 <tr>
@@ -61,39 +61,39 @@ Click a category to expand.
 </thead>
 <tbody>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/Global_Stablecoin_Hub_USD-EUR-CNY">Global Stablecoin Hub</a></strong> · <a href="https://dune.com/blitzer/global-stablecoin-hub-usd-eur-cny">Dune dashboard</a><br>DuneSQL dashboards for USD, EUR, and offshore RMB stablecoins, with notes on bridge double-counting and what can be inferred from counterparty labels.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/Global_Stablecoin_Hub_USD-EUR-CNY">Global Stablecoin Hub</a></strong> · <a href="https://dune.com/blitzer/global-stablecoin-hub-usd-eur-cny">Dashboard</a><br>DuneSQL dashboards for USD, EUR, and offshore RMB stablecoins, with notes on bridge double-counting and what can be inferred from counterparty labels.</td>
 <td align="right" valign="top">Apr&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/Lazarus_Kelp_DAO_Kill-Chain_Analysis">Kelp DAO Bridge Incident: On-Chain Analysis</a></strong><br>An incident case study that separates documented transfers from inferred wallet attribution.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/Lazarus_Kelp_DAO_Kill-Chain_Analysis">Kelp DAO Bridge Incident: On-Chain Analysis</a></strong> · <a href="https://dune.com/blitzer/lazarus-kelp-dao-kill-chain-analysis">Dashboard</a><br>An incident case study that separates documented transfers from inferred wallet attribution.</td>
 <td align="right" valign="top">Apr&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/Polymarket_and_Kalshi_Metrics">Polymarket and Kalshi Metrics</a></strong><br>A prediction-market volume dashboard for within-platform trends; Polymarket volume may count both sides of a matched trade.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/Polymarket_and_Kalshi_Metrics">Polymarket and Kalshi Metrics</a></strong> · <a href="https://dune.com/blitzer/polymarket-and-kalshi">Dashboard</a><br>A prediction-market volume dashboard for within-platform trends; Polymarket volume may count both sides of a matched trade.</td>
 <td align="right" valign="top">Feb&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/OpenSea_Metrics">OpenSea Metrics</a></strong><br>Cross-chain trading activity and an estimated annualized fee run rate, not an earnings forecast.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/OpenSea_Metrics">OpenSea Metrics</a></strong> · <a href="https://dune.com/blitzer/opensea">Dashboard</a><br>Cross-chain trading activity and an estimated annualized fee run rate, not an earnings forecast.</td>
 <td align="right" valign="top">Jan&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/Seaport_v1.6_Analytics">Seaport v1.6 Analytics</a></strong><br>A Dune dashboard tracking daily trading volume and trade counts for Seaport v1.6 across chains.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/Seaport_v1.6_Analytics">Seaport v1.6 Analytics</a></strong> · <a href="https://dune.com/blitzer/seaport-metrics">Dashboard</a><br>A Dune dashboard tracking daily trading volume and trade counts for Seaport v1.6 across chains.</td>
 <td align="right" valign="top">Sep&nbsp;2025</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/EVM_Wallet_Gas_Analytic">EVM Wallet Gas Analytics</a></strong><br>Cross-chain gas spending and protocol activity, with transaction-time USD estimates distinguished from USD equivalents at the current ETH price.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/EVM_Wallet_Gas_Analytic">EVM Wallet Gas Analytics</a></strong> · <a href="https://dune.com/blitzer/evm-wallet-gas-analytics">Dashboard</a><br>Cross-chain gas spending and protocol activity, with transaction-time USD estimates distinguished from USD equivalents at the current ETH price.</td>
 <td align="right" valign="top">Jan&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/Wallet_Analysis_Base">Base Wallet Analysis</a></strong><br>Wallet activity and NFT cash flow on Base, with simplified collection-level P&amp;L estimates from matched trades.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/Wallet_Analysis_Base">Base Wallet Analysis</a></strong> · <a href="https://dune.com/blitzer/wallet-analysis-base">Dashboard</a><br>Wallet activity and NFT cash flow on Base, with simplified collection-level P&amp;L estimates from matched trades.</td>
 <td align="right" valign="top">Jan&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/Wallet_Analysis_Ethereum">Ethereum Wallet Analysis</a></strong><br>Ethereum mainnet wallet analytics covering gas, transactions, internal traces, and selected token and NFT activity.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/Wallet_Analysis_Ethereum">Ethereum Wallet Analysis</a></strong> · <a href="https://dune.com/blitzer/gas-spend-calculator-ethereum">Dashboard</a><br>Ethereum mainnet wallet analytics covering gas, transactions, internal traces, and selected token and NFT activity.</td>
 <td align="right" valign="top">Jan&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/blitzer04/BTC_CKPool_Individual_Miner_Statistics">BTC CKPool Individual Miner Statistics</a></strong><br>Solo CKPool block history and a calculator for solo mining probability and expected electricity cost.</td>
+<td valign="top"><strong><a href="https://github.com/blitzer04/BTC_CKPool_Individual_Miner_Statistics">BTC CKPool Individual Miner Statistics</a></strong> · <a href="https://dune.com/blitzer/btc-lottery-miner">Dashboard</a><br>Solo CKPool block history and a calculator for solo mining probability and expected electricity cost.</td>
 <td align="right" valign="top">Jan&nbsp;2026</td>
 </tr>
 </tbody>
