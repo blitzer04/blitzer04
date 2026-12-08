@@ -20,7 +20,7 @@ or dashboard, and document what the data can and can't tell us.
 Click a category to expand.
 
 <details>
-<summary><strong>Quantitative Finance Research</strong> (5 projects — click to expand)</summary>
+<summary><strong>Quantitative Finance Research</strong> (5 projects)</summary>
 
 **[ETF Arbitrage & Creation/Redemption Monitor](https://github.com/blitzer04/etf-arbitrage-monitor)** · [Dashboard](https://blitzer04.github.io/etf-arbitrage-monitor/)
 
@@ -52,7 +52,7 @@ An educational simulation covering loan default risk, expected loss, and natural
 </details>
 
 <details>
-<summary><strong>On-Chain Analytics</strong> (9 projects — click to expand)</summary>
+<summary><strong>On-Chain Analytics</strong> (9 projects)</summary>
 
 **[Global Stablecoin Hub](https://github.com/blitzer04/Global_Stablecoin_Hub_USD-EUR-CNY)** · [Dune dashboard](https://dune.com/blitzer/global-stablecoin-hub-usd-eur-cny)
 
@@ -94,7 +94,7 @@ Solo CKPool block history and a calculator for solo mining probability and expec
 </details>
 
 <details>
-<summary><strong>Engineering &amp; Scientific Computing</strong> (2 projects — click to expand)</summary>
+<summary><strong>Engineering &amp; Scientific Computing</strong> (2 projects)</summary>
 
 **[Numerical Methods in MATLAB and Python](https://github.com/blitzer04/numerical-methods)**
 
