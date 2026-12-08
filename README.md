@@ -17,6 +17,9 @@ or dashboard, and document what the data can and can't tell us.
 
 ## Selected projects
 
+<details open>
+<summary><strong>Quantitative Finance Research</strong> (5 projects)</summary>
+
 **[ETF Arbitrage & Creation/Redemption Monitor](https://github.com/blitzer04/etf-arbitrage-monitor)** · [Dashboard](https://blitzer04.github.io/etf-arbitrage-monitor/)
 
 I built a Python monitor for 25 SPDR ETFs to study how creations and
@@ -36,20 +39,72 @@ An R analysis of five ETFs comparing risk, return, and minimum-variance
 allocations. It shows the in-sample trade-off between lower volatility and
 higher gross exposure when shorting is allowed.
 
-**[Numerical Methods in MATLAB and Python](https://github.com/blitzer04/numerical-methods)**
+**[Marriage, Employment, and Earnings in Mexico and Brazil](https://github.com/blitzer04/Comparative_Economic_Development)**
 
-Tested solvers and approximation methods with original examples, including
-convergence plots for root finding and ODE integration.
+An R analysis of how marital status relates to women’s employment and earnings in four IPUMS census samples; the findings are associations, not causal effects.
+
+**[Credit Risk and Gas Storage Pricing — Forage Simulation](https://github.com/blitzer04/JPMorgan_Quantitative_Research)**
+
+An educational simulation covering loan default risk, expected loss, and natural gas storage contract pricing.
+
+</details>
+
+<details>
+<summary><strong>On-Chain Analytics</strong> (9 projects)</summary>
 
 **[Global Stablecoin Hub](https://github.com/blitzer04/Global_Stablecoin_Hub_USD-EUR-CNY)** · [Dune dashboard](https://dune.com/blitzer/global-stablecoin-hub-usd-eur-cny)
 
 DuneSQL dashboards for USD, EUR, and offshore RMB stablecoins, with notes on
 bridge double-counting and what can be inferred from counterparty labels.
 
+**[Kelp DAO Bridge Incident: On-Chain Analysis](https://github.com/blitzer04/Lazarus_Kelp_DAO_Kill-Chain_Analysis)**
+
+An incident case study that separates documented transfers from inferred wallet attribution.
+
+**[Polymarket and Kalshi Metrics](https://github.com/blitzer04/Polymarket_and_Kalshi_Metrics)**
+
+A prediction-market volume dashboard for within-platform trends; Polymarket volume may count both sides of a matched trade.
+
+**[OpenSea Metrics](https://github.com/blitzer04/OpenSea_Metrics)**
+
+Cross-chain trading activity and an estimated annualized fee run rate, not an earnings forecast.
+
+**[Seaport v1.6 Analytics](https://github.com/blitzer04/Seaport_v1.6_Analytics)**
+
+A Dune dashboard tracking daily trading volume and trade counts for Seaport v1.6 across chains.
+
+**[EVM Wallet Gas Analytics](https://github.com/blitzer04/EVM_Wallet_Gas_Analytic)**
+
+Cross-chain gas spending and protocol activity, with transaction-time USD estimates distinguished from USD equivalents at the current ETH price.
+
+**[Base Wallet Analysis](https://github.com/blitzer04/Wallet_Analysis_Base)**
+
+Wallet activity and NFT cash flow on Base, with simplified collection-level P&L estimates from matched trades.
+
+**[Ethereum Wallet Analysis](https://github.com/blitzer04/Wallet_Analysis_Ethereum)**
+
+Ethereum mainnet wallet analytics covering gas, transactions, internal traces, and selected token and NFT activity.
+
+**[BTC CKPool Individual Miner Statistics](https://github.com/blitzer04/BTC_CKPool_Individual_Miner_Statistics)**
+
+Solo CKPool block history and a calculator for solo mining probability and expected electricity cost.
+
+</details>
+
+<details>
+<summary><strong>Engineering &amp; Scientific Computing</strong> (2 projects)</summary>
+
+**[Numerical Methods in MATLAB and Python](https://github.com/blitzer04/numerical-methods)**
+
+Tested solvers and approximation methods with original examples, including
+convergence plots for root finding and ODE integration.
+
 **[HusKey Password Manager](https://github.com/blitzer04/HusKey_Password_Manager)**
 
 A local security exercise demonstrating role-based access control and
 defensive regression tests in a containerized PHP/MySQL application.
+
+</details>
 
 ## 📫 How to Reach Me
 
